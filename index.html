@@ -1,0 +1,281 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Merry Christmas Chit Ya Sone Lay ❤️</title>
+
+<style>
+body {
+  margin:0;
+  font-family:"Poppins", Georgia, serif;
+  background: linear-gradient(135deg, #1a2a6c, #b21f1f, #fdbb2d);
+  background-size: 400% 400%;
+  animation: bgMove 15s ease infinite;
+  color:#fff;
+  text-align:center;
+  overflow:hidden;
+}
+
+@keyframes bgMove {
+  0% {background-position: 0% 50%;}
+  50% {background-position: 100% 50%;}
+  100% {background-position: 0% 50%;}
+}
+
+.page{
+  display:none;
+  height:100vh;
+  padding:40px;
+  overflow-y:auto;
+}
+
+.page.active{display:block;}
+
+h1{
+  font-size:38px;
+  letter-spacing:1px;
+  text-shadow:0 4px 15px rgba(0,0,0,0.4);
+}
+
+p{
+  font-size:21px;
+  max-width:650px;
+  margin:auto;
+  line-height:1.7;
+  color:#fffdf5;
+}
+
+img{
+  width:260px;
+  border-radius:24px;
+  margin:22px 0;
+  box-shadow:0 15px 35px rgba(0,0,0,0.4),
+             0 0 30px rgba(255,215,0,0.4);
+  transition: transform 0.4s ease;
+}
+
+img:hover{transform:scale(1.04);}
+
+button{
+  position:fixed;
+  bottom:20px;
+  font-size:22px;
+  background: linear-gradient(135deg, #ffd700, #ff9f00);
+  color:#5a1a00;
+  border:none;
+  padding:12px 24px;
+  border-radius:30px;
+  cursor:pointer;
+  box-shadow:0 10px 25px rgba(0,0,0,0.35);
+  transition: transform .2s ease, box-shadow .2s ease;
+}
+
+button:hover{
+  transform:translateY(-3px);
+  box-shadow:0 15px 30px rgba(0,0,0,0.45);
+}
+
+#prev{left:20px;}
+#next{right:20px;}
+
+.snow{
+  position:fixed;
+  top:-10px;
+  color:rgba(255,255,255,0.9);
+  text-shadow:0 0 8px rgba(255,255,255,0.8);
+  animation:fall linear infinite;
+}
+
+@keyframes fall{
+  to{transform:translateY(110vh);}
+}
+</style>
+</head>
+
+<body>
+
+<!-- 🎵 BACKGROUND MUSIC (fixed) -->
+<audio id="bgMusic" loop>
+  <source src="song.mp3" type="audio/mpeg">
+</audio>
+
+<!-- COVER PAGE -->
+<div class="page active" id="cover">
+  <h1 style="font-size:48px; margin-top:30vh;">Are you ready? 🎄❤️</h1>
+  <p style="font-size:22px; margin-top:20px;">
+    A small Christmas surprise made with all my love…
+  </p>
+  <button style="position:static; margin-top:40px; font-size:26px;" onclick="startMusic()">
+    Yes ❤️
+  </button>
+</div>
+
+<div class="page">
+  <h1>Merry Christmas 🎄❤️</h1>
+  <img src="1.jpg">
+  <p>
+    Merry Christmas my love,
+    On this beautiful Christmas day, I just want you to know that you are the most precious gift my life has ever received.
+    Your presence brings peace to my heart, happiness to my soul, and meaning to my days.
+    Every smile of yours makes my world brighter, and every moment with you feels like a blessing I never want to lose.
+  </p>
+</div>
+
+<div class="page">
+  <h1>My First Wish 💖</h1>
+  <img src="2.jpg">
+  <p>
+    My first wish this Christmas is not something big or expensive.
+    It is simply to spend my life beside you, Chit Ya Sone Lay.
+    I wish for mornings where I wake up thinking of you, days filled with your laughter,
+    and nights where your love keeps my heart warm.
+    As long as I have you, I know I will always be rich in love.
+  </p>
+</div>
+
+<div class="page">
+  <h1>You Are My Magic ✨</h1>
+  <img src="3.jpg">
+  <p>
+    You are the magic I never knew I needed.
+    Your smile has the power to erase my worries and heal my tired heart.
+    When life feels heavy, thinking about you gives me strength.
+    You are proof that miracles exist, and loving you is the most beautiful magic of my life.
+  </p>
+</div>
+
+<div class="page">
+  <h1>Forever With You 💞</h1>
+  <img src="4.jpg">
+  <p>
+    When I think about forever, I don’t imagine a perfect life or an easy road.
+    I imagine you beside me, Chit Ya Sone Lay, through every smile and every struggle.
+    With you, even the hard days feel lighter, and the good days feel unforgettable.
+    If I am allowed one forever in this life, I want it to be with you.
+  </p>
+</div>
+
+<div class="page">
+  <h1>You Are My Home 🏠❤️</h1>
+  <img src="5.jpg">
+  <p>
+    Home is not a place for me anymore — it is a feeling, and that feeling is you.
+    Whenever I hear your voice or see your smile, my heart feels safe and calm.
+    No matter how far I go or how busy life becomes, my soul always returns to you.
+    You are my comfort, my peace, and my truest home, Chit Ya Sone Lay.
+  </p>
+</div>
+
+<div class="page">
+  <h1>My Heart 🎁</h1>
+  <img src="6.jpg">
+  <p>
+    I give you my heart — fully, honestly, and forever.
+    It beats with your name, dreams of your happiness, and belongs only to you.
+    Loving you is the most precious gift life has ever given me.
+  </p>
+</div>
+
+<div class="page">
+  <h1>My Winter Dream ❄️</h1>
+  <img src="7.jpg">
+  <p>
+    Winter feels warmer when I think of you, Chit Ya Sone Lay.
+    Every cold night becomes softer knowing your love exists in my life.
+    My dream is simple — to watch the world change seasons while my love for you never does.
+    No matter how cold the winter, my heart will always be warm because of you.
+  </p>
+</div>
+
+<div class="page">
+  <h1>Only You 💘</h1>
+  <img src="8.jpg">
+  <p>
+    In a world full of choices, my heart chose only you.
+    It chose your kindness, your strength, your smile, and your soul.
+    Every day I wake up grateful that life led me to you.
+    Yesterday, today, tomorrow — my heart will always choose you.
+  </p>
+</div>
+
+<div class="page">
+  <h1>My Promise 💍</h1>
+  <img src="9.jpg">
+  <p>
+    I promise to stand by you when life is kind and when it is hard.
+    I promise to listen, to care, and to love you with patience and respect.
+    I may not be perfect, but my love for you will always be true and growing.
+    This is my promise to you, today and always, Chit Ya Sone Lay.
+  </p>
+</div>
+
+<div class="page">
+  <h1>Always Yours ❤️</h1>
+  <img src="10.jpg">
+  <p>
+    As this Christmas ends, I want you to know something very important.
+    No matter where life takes us, my heart will always belong to you.
+    You are my love, my best friend, and my greatest blessing.
+    Merry Christmas, Chit Ya Sone Lay — I am, and always will be, yours.
+  </p>
+</div>
+
+<div class="page">
+  <h1 style="font-size:46px; margin-top:25vh;">🎄 Merry Christmas 🎄</h1>
+  <p style="font-size:24px; margin-top:30px;">
+    This is the end of my little surprise,
+    but my love for you has no end.
+    Thank you for being you, Luu Gyi Min Lay.
+    ❤️
+  </p>
+  <p style="margin-top:40px; font-size:18px; opacity:0.9;">
+    — With all my heart
+  </p>
+</div>
+
+<button id="prev" onclick="prev()">⬅</button>
+<button id="next" onclick="next()">➡</button>
+
+<script>
+let pages = document.querySelectorAll('.page');
+let current = 0;
+let music = document.getElementById("bgMusic");
+
+function showPage(i){
+  pages.forEach(p => p.classList.remove('active'));
+  pages[i].classList.add('active');
+}
+
+function next(){
+  if(current < pages.length - 1){
+    current++;
+    showPage(current);
+  }
+}
+
+function prev(){
+  if(current > 0){
+    current--;
+    showPage(current);
+  }
+}
+
+function startMusic(){
+  music.play().catch(()=>{});
+  next();
+}
+
+/* ❄ Snow effect */
+for(let i=0;i<40;i++){
+  let s = document.createElement('div');
+  s.className = 'snow';
+  s.innerHTML = '❄';
+  s.style.left = Math.random()*100 + 'vw';
+  s.style.animationDuration = (3+Math.random()*5) + 's';
+  s.style.fontSize = (10+Math.random()*20) + 'px';
+  document.body.appendChild(s);
+}
+</script>
+
+</body>
+</html>
